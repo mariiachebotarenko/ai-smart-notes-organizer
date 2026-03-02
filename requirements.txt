@@ -1,0 +1,24 @@
+# Telegram Bot Framework
+python-telegram-bot==20.7
+
+huggingface_hub >= 0.19
+
+# AI and Machine Learning
+transformers == 4.36.2
+sentence-transformers >= 2.6
+torch==2.1.2
+
+# Vector Database
+faiss-cpu==1.7.4
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Data Processing
+numpy==1.24.3
+
+# Date/Time Parsing
+python-dateutil==2.8.2
+
+# Utilities
+typing-extensions==4.9.0
